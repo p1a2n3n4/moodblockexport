@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796327976|1474109881';
+const CACHE_VERSION = '1796840824|724796393';
 /** @type {string} */
 const CACHE_PREFIX = 'mood block-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
